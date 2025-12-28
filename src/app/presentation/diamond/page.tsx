@@ -694,7 +694,7 @@ const DiamondPresentation = () => {
     };
 
     return (
-        <div className={`w-full bg-slate-950 font-sans text-slate-200 overflow-hidden relative flex flex-col ${isFullScreen ? 'fixed inset-0 z-50' : 'h-screen'}`}>
+        <div className={`w-full bg-slate-950 font-sans text-slate-200 overflow-hidden relative flex flex-col ${isFullScreen ? 'fixed inset-0 z-50 h-screen' : 'h-screen'}`}>
 
             {/* Background Ambience */}
             <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-900/20 via-slate-950 to-slate-950 pointer-events-none" />
@@ -718,7 +718,7 @@ const DiamondPresentation = () => {
             </div>
 
             {/* Control Bar */}
-            <div className="h-20 bg-slate-900/90 backdrop-blur-md border-t border-slate-800 flex items-center justify-between px-6 z-20">
+            <div className={`h-20 bg-slate-900/90 backdrop-blur-md border-t border-slate-800 flex items-center justify-between px-6 z-20 ${isFullScreen ? 'absolute bottom-0 left-0 right-0' : ''}`}>
 
                 {/* Progress Bar (Bottom Edge) */}
                 <div className="absolute top-0 left-0 h-1 bg-slate-800 w-full">
@@ -734,8 +734,6 @@ const DiamondPresentation = () => {
                     </Link>
                     <span className="hidden sm:inline text-slate-600">|</span>
                     <span>{currentSlide + 1} / {slides.length}</span>
-                    <span className="hidden sm:inline text-slate-600">|</span>
-                    <span className="hidden sm:inline tracking-wider uppercase">Diamond Strategy Q1</span>
                 </div>
 
                 <div className="flex items-center gap-4">
