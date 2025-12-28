@@ -80,10 +80,6 @@ export default function Home() {
           ))}
         </motion.div>
       </div>
-
-      <footer className="absolute bottom-6 text-slate-600 text-sm font-light">
-        © 2025 Diamond Leadership Assembly
-      </footer>
     </main>
   );
 }
