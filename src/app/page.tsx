@@ -1,13 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import { Diamond, ArrowRight, ShieldCheck, TrendingUp, Users } from "lucide-react";
+import { ArrowRight, ShieldCheck, TrendingUp, Users } from "lucide-react";
 import { motion } from "framer-motion";
+import FinsureLogo from "../components/FinsureLogo";
 
 export default function Home() {
   return (
     <main className="relative min-h-screen w-full bg-slate-950 overflow-hidden flex flex-col items-center justify-center text-white selection:bg-yellow-500/30">
-      
+
       {/* Background Effects */}
       <div className="absolute inset-0 z-0">
         <div className="absolute top-0 left-1/4 w-96 h-96 bg-blue-600/20 rounded-full blur-[128px] animate-pulse" />
@@ -16,16 +17,16 @@ export default function Home() {
       </div>
 
       <div className="z-10 container mx-auto px-4 flex flex-col items-center text-center">
-        
-        {/* Animated Diamond Icon */}
+
+        {/* Animated Logo */}
         <motion.div
           initial={{ scale: 0, rotate: -45 }}
           animate={{ scale: 1, rotate: 0 }}
           transition={{ duration: 0.8, ease: "easeOut", type: "spring" }}
           className="mb-8 relative"
         >
-          <div className="absolute inset-0 bg-yellow-400/20 blur-xl rounded-full" />
-          <Diamond className="w-24 h-24 text-yellow-500 relative z-10 drop-shadow-[0_0_25px_rgba(234,179,8,0.5)]" />
+          <div className="absolute inset-0 bg-blue-400/30 blur-2xl rounded-full" />
+          <FinsureLogo size={100} className="relative z-10 drop-shadow-2xl" />
         </motion.div>
 
         {/* Title Section */}
@@ -36,7 +37,7 @@ export default function Home() {
           className="mb-12 space-y-4"
         >
           <h1 className="text-5xl md:text-7xl font-bold tracking-tight bg-gradient-to-r from-white via-blue-100 to-slate-400 bg-clip-text text-transparent">
-            Diamond Leadership
+            Finsure Academy
           </h1>
           <p className="text-xl md:text-2xl text-slate-400 font-light max-w-2xl mx-auto">
             Building Legacy Through System, Strategy & Standards
@@ -49,7 +50,7 @@ export default function Home() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.6, duration: 0.8 }}
         >
-          <Link 
+          <Link
             href="/presentation/diamond"
             className="group relative inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full text-lg font-semibold tracking-wide hover:from-blue-500 hover:to-blue-600 transition-all duration-300 shadow-[0_0_20px_rgba(37,99,235,0.3)] hover:shadow-[0_0_30px_rgba(37,99,235,0.5)] hover:-translate-y-1"
           >
